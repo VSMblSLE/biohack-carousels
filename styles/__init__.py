@@ -3,10 +3,10 @@ from importlib import import_module
 
 AVAILABLE = {
     "editorial_wellness":  "editorial_wellness",
-    # 'lab_carbon':        'lab_carbon',           # placeholder
-    # 'medical_educator':  'medical_educator',     # placeholder
-    # 'bold_statement':    'bold_statement',       # placeholder
-    # 'minimal_scientific':'minimal_scientific',   # placeholder
+    "lab_carbon":          "lab_carbon",
+    "medical_educator":    "medical_educator",
+    "bold_statement":      "bold_statement",
+    "minimal_scientific":  "minimal_scientific",
 }
 
 def get_style(name):

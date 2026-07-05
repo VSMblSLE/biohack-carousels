@@ -14,11 +14,11 @@
 biohack-carousels/
 ├── assets/fonts/          # IBM Plex TTF (не трогать, лежат в git)
 ├── styles/                # Один .py на стиль. Каждый экспортирует RENDERERS = {kind: fn}
-│   ├── editorial_wellness.py    ← готов
-│   ├── lab_carbon.py            ← TODO
-│   ├── medical_educator.py      ← TODO
-│   ├── bold_statement.py        ← TODO
-│   └── minimal_scientific.py    ← TODO
+│   ├── editorial_wellness.py    ← готов (weda.health)
+│   ├── lab_carbon.py            ← готов (Bryan Johnson / Whoop)
+│   ├── medical_educator.py      ← готов (food_biochemistry)
+│   ├── bold_statement.py        ← готов (viral quotes)
+│   └── minimal_scientific.py    ← готов (arxiv preprint)
 ├── examples/              # Готовые POST-словари
 ├── scripts/render.py      # Универсальный CLI-рендерер
 ├── output/                # Куда падают PNG (в .gitignore)

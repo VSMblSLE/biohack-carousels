@@ -1,19 +1,21 @@
 # Preview
 
-Пример карусели, сгенерированной шаблоном `editorial_wellness` из `examples/perimenopause.py`.
+Все 5 стилей, применённых к одному контенту (`examples/perimenopause.py`).
 
-Это то, что ты получишь, если склонируешь репу и запустишь:
+Хочешь увидеть — открой любую подпапку, смотри `01_cover.png` → `02_quote.png` → `03_content.png` → `04_cta.png`.
+
+| Папка | Стиль | Vibe |
+|---|---|---|
+| `editorial_wellness/` | Warm tan + Serif Italic + dotted decoration | weda.health, editorial magazine |
+| `lab_carbon/` | Carbon + Amber + IBM Plex Serif Light | Bryan Johnson Blueprint, Whoop lab-report |
+| `medical_educator/` | Bone + Deep Green + Serif Bold CAPS + checkmark icons | food_biochemistry, интегративный врач |
+| `bold_statement/` | Amber full-bleed + огромный Serif Italic Carbon | Вирусные цитаты, ключевые числа, memorable posts |
+| `minimal_scientific/` | Pure white + Charcoal Serif + Mono footnotes | arxiv/BMJ preprint, для научных разборов |
+
+Формат каждого PNG: **1080x1350** (portrait 4:5, IG feed max).
+
+Хочешь свой пост в одном из стилей? Копируй `examples/perimenopause.py`, меняй `POST`, запускай:
 
 ```
-python scripts/render.py --style editorial_wellness --content examples/perimenopause.py
+python scripts/render.py --style <название_стиля> --content examples/my_post.py
 ```
-
-- `01_cover.png` - обложка карусели (заголовок + eyebrow)
-- `02_quote.png` - главная цитата с highlighted в dotted овале
-- `03_content.png` - разбор темы с большой цифрой в круге
-- `04_cta.png` - финальный призыв (handle + URL)
-
-Формат каждого PNG: **1080x1350** (portrait 4:5), стандарт IG feed carousel.
-
-Если хочешь свою карусель - копируй `examples/perimenopause.py` в новый файл, меняй текст, запускай.
-Полная схема POST - в корневом `README.md`.

@@ -34,13 +34,15 @@ PNG-файлы появятся в `output/<slug>_<style>/`. Заливай их
 
 ## Доступные стили
 
+Все 5 готовы. Превью каждого - в `preview/<style>/`.
+
 | Style | Референс | Vibe | Для каких тем |
 |---|---|---|---|
-| **editorial_wellness** ✓ | weda.health | Тёплый tan градиент, крупный Serif Italic, dotted decoration | Разборы, философские посты о здоровье, женская аудитория |
-| lab_carbon (скоро) | Bryan Johnson / Whoop | Carbon + Amber IBM Plex, lab-эстетика | Строгие протоколы, биомаркеры, science-heavy разборы |
-| medical_educator (скоро) | food_biochemistry | Bone + Deep Green, Serif Caps + Sans, flat line-иконки | Разборы добавок, «как читать анализы» |
-| bold_statement (скоро) | Bryan Johnson quotes | Amber full-bleed, огромная типографика | Вирусные хуки, цитаты, ключевые числа |
-| minimal_scientific (скоро) | arxiv / preprint | Pure white + charcoal + Plex Mono | Сложные научные разборы с графиками |
+| **editorial_wellness** | weda.health | Тёплый tan градиент, крупный Serif Italic, dotted decoration | Разборы, философские посты о здоровье, женская аудитория |
+| **lab_carbon** | Bryan Johnson / Whoop | Carbon + Amber + IBM Plex Serif Light, lab-эстетика | Строгие протоколы, биомаркеры, science-heavy разборы |
+| **medical_educator** | food_biochemistry | Bone + Deep Green, Serif Bold CAPS + checkmark icons | Разборы добавок, «как читать анализы», интегративный врач |
+| **bold_statement** | Bryan Johnson quotes | Amber full-bleed, огромный Serif Italic Carbon | Вирусные хуки, цитаты, ключевые числа, memorable posts |
+| **minimal_scientific** | arxiv / BMJ preprint | Pure white + Charcoal Serif + Mono footnotes | Сложные научные разборы с графиками, для «нёрдов» |
 
 ## Схема POST
 
@@ -130,10 +132,10 @@ POST = {
 ## Roadmap
 
 - [x] `editorial_wellness` (weda.health-style)
-- [ ] `lab_carbon` (Bryan Johnson-style, миграция с существующего make_carousel)
-- [ ] `medical_educator` (food_biochemistry-style)
-- [ ] `bold_statement` (viral quote-style)
-- [ ] `minimal_scientific` (arxiv-style)
+- [x] `lab_carbon` (Bryan Johnson / Whoop-style)
+- [x] `medical_educator` (food_biochemistry-style)
+- [x] `bold_statement` (viral quote-style)
+- [x] `minimal_scientific` (arxiv/BMJ preprint-style)
 - [ ] PDF-guide generator (несколько стилей)
 - [ ] Story-версия 1080x1920 для тех же шаблонов
 
